@@ -3,7 +3,18 @@
 Session based at this time. You must log in to access any protected routes.
 ### Miscellaneous
 #### Register
+**Route:**  
+`POST /register`  
 #### Login
+**Route:**  
+`POST /login`
+#### Logout
+**Route:**  
+`GET /logout`
+#### Deploy _Internal ONLY_
+Used to deploy via Github. Should **not** be be used.  
+**Route:**  
+`POST /deploy`
 ### Users
 #### Create *Not Implemented*
 **Route:**  
