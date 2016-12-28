@@ -1,38 +1,42 @@
 # Our API
 ### Authentication
-Session based at this time. You must log in to access any protected routes.
-### Miscellaneous
-#### Register
-**Route:**  
-`POST /register`  
-#### Login
-**Route:**  
-`POST /login`
-#### Logout
-**Route:**  
-`GET /logout`
-#### Deploy _Internal ONLY_
-Used to deploy via Github. Should **not** be be used.  
-**Route:**  
-`POST /deploy`
+Session based at this time. You must log in to access any protected routes.  
+All API routes return a JSON response. It will follow the format:  
+```json
+{
+  "status": "OK",
+  "data": "{}",
+}
+```
+If `status` is not `OK` then `data` will contain a human readable error message. The response should also provide an appropriate [HTTP status code](http://www.restapitutorial.com/httpstatuscodes.html).  
+
+All routes listed here should be prefixed by `/api`, for example `GET /api/users`.
+***
 ### Users
+#### List
+**Route:**  
+`GET /users`  
+#### Show
+**Route:**  
+`GET /user/{id}`  
 #### Create *Not Implemented*
 **Route:**  
-`POST: /users/`
+`POST /users`
 #### Update _Admin or Logged In_
 **Route:**  
-`PATCH: /user/{id}`  
+`PATCH /user/{id}`  
 **Parameters:**  
 `string first_name`  
 `string last_name`  
 `boolean admin_toggle` Must have administrative privileges to change.  
 `integer gender` The ID of the Gender to assign.  
+***
 ### Genders
 #### Swap  
 This route allows for the changing of all Users with a given to Gender to another Gender in the case of deletion.  
 _Must have administrator privileges._  
 **Route:**  
-`PATCH: /gender/{id}/replace`  
+`PATCH /gender/{id}/replace`  
 **Parameters:**  
 `integer with` The ID for the Gender to serve as replacement.
 #### Delete _Must have administrator privileges._ 
@@ -44,9 +48,10 @@ _Must have administrator privileges._
 **Parameters:**          
 `string name`  
 `string icon` This is used as the icon class for the symbolic representation.
+***
 ### Newsletters
 #### Subscribing
 **Route:**   
-`POST: /newsletters/subscription`  
+`POST /newsletters/subscription`  
 **Parameters:**                
 `string email`
