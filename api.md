@@ -32,9 +32,8 @@ All routes listed here should be prefixed by `/api`, for example `GET /api/users
 `integer gender` The ID of the Gender to assign.  
 ***
 ### Genders
-#### Swap  
-This route allows for the changing of all Users with a given to Gender to another Gender in the case of deletion.  
-_Must have administrator privileges._  
+#### Swap _Must have administrator privileges._  
+This route allows for the changing of all Users with a given to Gender to another Gender in the case of deletion.    
 **Route:**  
 `PATCH /gender/{id}/replace`  
 **Parameters:**  
@@ -47,7 +46,7 @@ _Must have administrator privileges._
 `POST /genders`  
 **Parameters:**          
 `string name`  
-`string icon` This is used as the icon class for the symbolic representation.
+`string icon` This is used as the icon class for the symbolic representation. See [Semantic UI](http://semantic-ui.com/elements/icon.html) for classes available.  
 ***
 ### Newsletters
 #### Subscribing
