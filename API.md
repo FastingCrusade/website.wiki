@@ -1,6 +1,10 @@
 # Our API
 ### Authentication
-Session based at this time. You must log in to access any protected routes.  
+All authenticated routes on the API must be requested with an `Authorization` header.
+```
+Authorization: Bearer <User API token>
+```
+### Responses
 All API routes return a JSON response. It will follow the format:  
 ```json
 {
@@ -12,6 +16,9 @@ If `status` is not `OK` then `data` will contain a human readable error message.
 
 All routes listed here should be prefixed by `/api`, for example `GET /api/users`.
 ***
+## Routes
+Routes marked *Admin* require the user making the request to have administrative privleges.  
+Routes marked *Self* are accessible only for the same user as represented by the token provided.
 ### Users
 #### List
 **Route:**  
@@ -19,38 +26,50 @@ All routes listed here should be prefixed by `/api`, for example `GET /api/users
 #### Show
 **Route:**  
 `GET /user/{id}`  
-#### Create *Not Implemented*
-**Route:**  
-`POST /users`
-#### Update _Admin or Logged In_
+#### Update _Admin|Self_
 **Route:**  
 `PATCH /user/{id}`  
 **Parameters:**  
-`string first_name`  
-`string last_name`  
-`boolean admin_toggle` Must have administrative privileges to change.  
-`integer gender` The ID of the Gender to assign.  
+
+Name | Type | Description
+------- | ------ | -----
+first_name | string | 
+last_name | string |  
+admin_toggle | boolean | Must have administrative privileges to change.  
+gender | integer | The ID of the Gender to assign.  
+
 ***
 ### Genders
-#### Swap _Must have administrator privileges._  
+#### Swap _Admin_  
 This route allows for the changing of all Users with a given to Gender to another Gender in the case of deletion.    
 **Route:**  
 `PATCH /gender/{id}/replace`  
-**Parameters:**  
-`integer with` The ID for the Gender to serve as replacement.
-#### Delete _Must have administrator privileges._ 
+**Parameters:** 
+ 
+Name | Type | Description
+----- | ---- | -----
+with | integer | The ID for the Gender to serve as replacement.
+
+#### Delete _Admin_ 
 **Route:**  
 `DELETE /gender/{id}`
-#### Create _Must have administrator privileges._
+#### Create _Admin_
 **Route:**  
 `POST /genders`  
-**Parameters:**          
-`string name`  
-`string icon` This is used as the icon class for the symbolic representation. See [Semantic UI](http://semantic-ui.com/elements/icon.html) for classes available.  
+**Parameters:**   
+
+Name | Type | Description
+----- | ----- | ------       
+name | string | 
+icon | string | This is used as the icon class for the symbolic representation. See [Semantic UI](http://semantic-ui.com/elements/icon.html) for classes available.  
+
 ***
 ### Newsletters
 #### Subscribing
 **Route:**   
 `POST /newsletters/subscription`  
 **Parameters:**                
-`string email`
+
+Name | Type | Description
+----- | ----- | -----
+email | string |
