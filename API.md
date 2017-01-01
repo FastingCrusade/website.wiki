@@ -72,3 +72,19 @@ icon | string | This is used as the icon class for the symbolic representation. 
 Name | Type | Description
 ----- | ----- | -----
 email | string |
+
+***
+### Fasts
+#### Create
+**Route:**  
+`POST /fasts`  
+**Parameters:**
+
+Name | Type | Description
+----- | ----- | -----
+user_id | integer | The ID of the user owning the fast.
+category_id | integer | The ID of the category the fast belongs in.
+subtype | string | _Optional_
+start | timestamp | 
+end | timestamp | 
+description | string | 
