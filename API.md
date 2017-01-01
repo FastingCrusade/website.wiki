@@ -1,10 +1,9 @@
-# Our API
-### Authentication
+## Authentication
 All authenticated routes on the API must be requested with an `Authorization` header.
 ```
 Authorization: Bearer <User API token>
 ```
-### Responses
+## Responses
 All API routes return a JSON response. It will follow the format:  
 ```json
 {
