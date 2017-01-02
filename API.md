@@ -88,3 +88,12 @@ subtype | string | _Optional_
 start | timestamp | 
 end | timestamp | 
 description | string | 
+
+#### List
+**Route:**  
+`GET /fasts`  
+**Parameters:**  
+
+Name | Type | Description
+------ | ----- | ------
+Page | integer | _Optional_ Which page in the set to return. Defaults to `1`.
