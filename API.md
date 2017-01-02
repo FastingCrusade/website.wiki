@@ -75,7 +75,7 @@ email | string |
 
 ***
 ### Fasts
-#### Create
+#### Create _Admin|Self_
 **Route:**  
 `POST /fasts`  
 **Parameters:**
