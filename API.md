@@ -96,4 +96,4 @@ description | string |
 
 Name | Type | Description
 ------ | ----- | ------
-Page | integer | _Optional_ Which page in the set to return. Defaults to `1`.
+page | integer | _Optional_ Which page in the set to return. Defaults to `1`.
