@@ -37,6 +37,10 @@ last_name | string |
 admin_toggle | boolean | Must have administrative privileges to change.  
 gender | integer | The ID of the Gender to assign.  
 
+#### Fasts
+**Route:**  
+`GET /user/{id}/fasts`  
+
 ***
 ### Genders
 #### Swap _Admin_  
