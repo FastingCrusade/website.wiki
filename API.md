@@ -101,3 +101,22 @@ description | string |
 Name | Type | Description
 ------ | ----- | ------
 page | integer | _Optional_ Which page in the set to return. Defaults to `1`.
+
+
+### Comments
+#### Comments on Fast
+**Route:**  
+`GET /fast/{fast_id}/comments`  
+
+#### Comment on Fast _Self_
+**Route:**  
+`POST /fast/{fast_id}/comments`  
+**Parameters:**
+
+Name | Type | Description
+-----|------|----
+contents | string | The body of the comment.
+
+#### Delete Comment from Fast _Self|Admin_
+**Route:**  
+`DELETE /fast/{fast_id}/comment/{comment_id}`  
