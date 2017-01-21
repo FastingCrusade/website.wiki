@@ -117,6 +117,16 @@ Name | Type | Description
 -----|------|----
 contents | string | The body of the comment.
 
-#### Delete Comment from Fast _Self|Admin_
+#### Delete Comment _Self|Admin_
 **Route:**  
-`DELETE /fast/{fast_id}/comment/{comment_id}`  
+`DELETE /comments/{comment_id}`  
+
+#### Update Comment _Self_
+**Route:**  
+`POST /comments/{comment_id}`  
+
+**Parameters:**  
+
+Name | Type | Description
+-----|------|-----
+contents | string | The body of the comment.
