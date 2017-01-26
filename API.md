@@ -130,3 +130,19 @@ contents | string | The body of the comment.
 Name | Type | Description
 -----|------|-----
 contents | string | The body of the comment.
+
+#### Replies on Comment
+**Route:**  
+`GET /comment/{comment_id}/replies`  
+
+#### Comment on Comment _Self_
+This is a "reply" to a comment.
+
+**Route:**
+`POST /comment/{comment_id}/replies`
+
+**Parameters:**
+
+Name | Type | Description
+-----|-----|-----
+contents | string | The body of the comment.
