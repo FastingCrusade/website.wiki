@@ -37,6 +37,30 @@ last_name | string |
 admin_toggle | boolean | Must have administrative privileges to change.  
 gender | integer | The ID of the Gender to assign.  
 
+#### Register
+**Route:**  
+`POST /register`  
+**Parameters:**
+
+Name | Type | Description
+-----|-----|-----
+email | string | The customer's email address.
+password | string | The password used for the customer.
+
+#### Login
+**Route:**  
+`POST /login`  
+**Parameters:**  
+
+Name | Type | Description
+-----|-----|----
+email | string | Email address to identify the customer.
+password | string | Password to authenticate customer.
+
+#### Logout
+**Route:**  
+`GET /logout`
+
 #### Fasts
 **Route:**  
 `GET /user/{id}/fasts`  
