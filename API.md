@@ -46,8 +46,8 @@ Name | Type | Description
 -----|-----|-----
 email | string | The customer's email address.
 password | string | The password used for the customer.
-nonce | string | The square nonce
-name | string | User name, optional.
+nonce | string | The Square nonce.
+cost | number | The subscription cost for this user.
 
 #### Login
 **Route:**  
