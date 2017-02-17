@@ -47,7 +47,7 @@ Name | Type | Description
 email | string | The customer's email address.
 password | string | The password used for the customer.
 nonce | string | The Square nonce.
-cost | number | The subscription cost for this user.
+discount_code | string | _Optional_ Applicable discount code.
 
 #### Login
 **Route:**  
